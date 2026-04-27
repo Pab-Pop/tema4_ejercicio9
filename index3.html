@@ -1,0 +1,89 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universidad</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+</head>
+<body>
+    <nav class="navbar navbar-dark bg-dark">
+        <div class="container">
+            <span class="navbar-brand">Portal Docente</span>
+            <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#logoutModal">Cerrar Sesión</button>
+        </div>
+    </nav>
+    <div class="container mt-4">
+        <ul class="nav nav-tabs">
+            <li class="nav-item">
+                <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#materias">Mis Materias</button>
+            </li>
+            <li class="nav-item">
+                <button class="nav-link" data-bs-toggle="tab" data-bs-target="#notas">Subir Notas</button>
+            </li>
+        </ul>
+        <div class="tab-content mt-3">
+            <div class="tab-pane fade show active" id="materias">
+                <h3>Mis Materias</h3>
+                <table class="table tab-hover table-bordered align-middel mb-0">
+                    <thead class="table-dark">
+                        <tr>
+                            <th scope="col">Materia</th>
+                            <th scope="col">Horario</th>
+                            <th scope="col">Tiempo de Clase</th>
+                            <th scope="col">Nro de Alumnos</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th>Matemáticas</th>
+                            <td>13:00</td>
+                            <td>2 Hr</td>
+                            <td>46</td>
+                        </tr>
+                        <tr>
+                            <th>Programación</th>
+                            <td>8:00</td>
+                            <td>1:30 Hr</td>
+                            <td>32</td>
+                        </tr>
+                        <tr>
+                            <th>Base de Datos</th>
+                            <td>17:00</td>
+                            <td>1 Hr</td>
+                            <td>20</td>
+                        </tr>
+                        <tr>
+                            <th>Game Desing</th>
+                            <td>16:00</td>
+                            <td>3 Hr</td>
+                            <td>70</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="tab-pane fade" id="notas">
+            <h3>Subir Notas</h3>
+                <form>
+                    <input class="form-control mb-2" placeholder="Estudiante">
+                    <input class="form-control mb-2" placeholder="Nota">
+                    <button class="btn btn-success">Guardar</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade p-4" id="logoutModal">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                <h5>Cerrar sesión</h5>
+            </div>
+            <div class="modal-body">¿Seguro que deseas salir?</div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                    <button class="btn btn-danger" onclick="logout()">Salir</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js
+    "></script>
+</body>
